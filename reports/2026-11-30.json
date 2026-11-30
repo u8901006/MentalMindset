@@ -1,0 +1,42 @@
+{
+  "subject": "Daily research report for 2026-11-30",
+  "preview": "Changes in partner accommodation of PTSD symptoms following brief couple therapy for PTSD.",
+  "sources": {
+    "journals": [
+      "Assessment",
+      "European journal of psychotraumatology"
+    ],
+    "selected_count": 5
+  },
+  "items": [
+    {
+      "title": "Changes in partner accommodation of PTSD symptoms following brief couple therapy for PTSD.",
+      "journal": "European journal of psychotraumatology"
+    },
+    {
+      "title": "Evidence on differentiating ICD-11 cPTSD and personality disorders: a scoping review protocol.",
+      "journal": "European journal of psychotraumatology"
+    },
+    {
+      "title": "Adaptation and psychometric evaluation of the long and short forms of the yearning in situations of loss scale in a Turkish sample.",
+      "journal": "European journal of psychotraumatology"
+    },
+    {
+      "title": "Moral rupture and moral reaffirmation following mass atrocities: the experiences of body handlers.",
+      "journal": "European journal of psychotraumatology"
+    },
+    {
+      "title": "Psychometric Properties of the SF-12 Survey in Huntington's Disease.",
+      "journal": "Assessment"
+    }
+  ],
+  "delivery": {
+    "email": {
+      "enabled": false,
+      "to": []
+    },
+    "push": {
+      "enabled": false
+    }
+  }
+}
