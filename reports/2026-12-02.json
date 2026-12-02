@@ -1,0 +1,33 @@
+{
+  "subject": "Daily research report for 2026-12-02",
+  "preview": "Childhood trauma, unpredictability, and hoarding behaviours: the mediating effects of anxiety and depression.",
+  "sources": {
+    "journals": [
+      "European journal of psychotraumatology"
+    ],
+    "selected_count": 3
+  },
+  "items": [
+    {
+      "title": "Childhood trauma, unpredictability, and hoarding behaviours: the mediating effects of anxiety and depression.",
+      "journal": "European journal of psychotraumatology"
+    },
+    {
+      "title": "Prolonged exposure for PTSD related to intimate partner violence during ongoing threat: a case study.",
+      "journal": "European journal of psychotraumatology"
+    },
+    {
+      "title": "Relational effects of sexual abuse disclosure: perspectives of victims, offenders, and confidants.",
+      "journal": "European journal of psychotraumatology"
+    }
+  ],
+  "delivery": {
+    "email": {
+      "enabled": false,
+      "to": []
+    },
+    "push": {
+      "enabled": false
+    }
+  }
+}
