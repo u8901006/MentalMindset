@@ -1,0 +1,53 @@
+{
+  "subject": "Daily research report for 2026-12-03",
+  "preview": "Psychometric Properties of the Child and Adolescent PsychProfiler: Self-Report Form.",
+  "sources": {
+    "journals": [
+      "Assessment"
+    ],
+    "selected_count": 8
+  },
+  "items": [
+    {
+      "title": "Psychometric Properties of the Child and Adolescent PsychProfiler: Self-Report Form.",
+      "journal": "Assessment"
+    },
+    {
+      "title": "Factor Structure and Factorial Invariance of Scores on the PCL-5, PHQ-8, and GAD-7 Across Veterans by Sexual Orientation and Gender Identity.",
+      "journal": "Assessment"
+    },
+    {
+      "title": "Cultural Validity of the Mental Help Seeking Attitudes Scale Among Three Racially Minoritized Groups With Chronic Pain in the United States.",
+      "journal": "Assessment"
+    },
+    {
+      "title": "One Construct or Many? Clarifying the Structure and Meaning of Measures of Psychological and Cognitive Flexibility and Their Components in a Community and Chronic Pain Sample.",
+      "journal": "Assessment"
+    },
+    {
+      "title": "A Psychometric Analysis of the Military Stigma Scale.",
+      "journal": "Assessment"
+    },
+    {
+      "title": "Cool and Hot Executive Functions in The Brain Network: Insight From a New Assessment Instrument for Measuring Cool and Hot Inhibition.",
+      "journal": "Assessment"
+    },
+    {
+      "title": "Development and Validation of the Motives for Using Substances for Trauma Coping (MUST-Cope) Questionnaire: A Novel Multidimensional Scale to Assess Trauma-Specific Substance Use Coping Motives.",
+      "journal": "Assessment"
+    },
+    {
+      "title": "The Maladaptive Schema Scale (MSS): Development and Validation of a Comprehensive Questionnaire for Beliefs Related to Psychopathology.",
+      "journal": "Assessment"
+    }
+  ],
+  "delivery": {
+    "email": {
+      "enabled": false,
+      "to": []
+    },
+    "push": {
+      "enabled": false
+    }
+  }
+}
