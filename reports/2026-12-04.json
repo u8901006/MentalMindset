@@ -1,0 +1,25 @@
+{
+  "subject": "Daily research report for 2026-12-04",
+  "preview": "Associations between moral injury symptom severity and suicide risk, functioning, and well-being among U.S. veterans.",
+  "sources": {
+    "journals": [
+      "Journal of traumatic stress"
+    ],
+    "selected_count": 1
+  },
+  "items": [
+    {
+      "title": "Associations between moral injury symptom severity and suicide risk, functioning, and well-being among U.S. veterans.",
+      "journal": "Journal of traumatic stress"
+    }
+  ],
+  "delivery": {
+    "email": {
+      "enabled": false,
+      "to": []
+    },
+    "push": {
+      "enabled": false
+    }
+  }
+}
