@@ -1,0 +1,25 @@
+{
+  "subject": "Daily research report for 2026-12-07",
+  "preview": "Coping Flexibility in Young Adults: Cross-Cultural Validation of the Coping Flexibility Scale (CFS) Across Six Countries.",
+  "sources": {
+    "journals": [
+      "Assessment"
+    ],
+    "selected_count": 1
+  },
+  "items": [
+    {
+      "title": "Coping Flexibility in Young Adults: Cross-Cultural Validation of the Coping Flexibility Scale (CFS) Across Six Countries.",
+      "journal": "Assessment"
+    }
+  ],
+  "delivery": {
+    "email": {
+      "enabled": false,
+      "to": []
+    },
+    "push": {
+      "enabled": false
+    }
+  }
+}
