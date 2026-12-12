@@ -1,0 +1,29 @@
+{
+  "subject": "Daily research report for 2026-12-12",
+  "preview": "Cool and Hot Executive Functions in The Brain Network: Insight From a New Assessment Instrument for Measuring Cool and Hot Inhibition.",
+  "sources": {
+    "journals": [
+      "Assessment"
+    ],
+    "selected_count": 2
+  },
+  "items": [
+    {
+      "title": "Cool and Hot Executive Functions in The Brain Network: Insight From a New Assessment Instrument for Measuring Cool and Hot Inhibition.",
+      "journal": "Assessment"
+    },
+    {
+      "title": "The Bodily Intolerance of Uncertainty Questionnaire: Conceptualization, Development, and Psychometric Evaluation of a New Construct.",
+      "journal": "Assessment"
+    }
+  ],
+  "delivery": {
+    "email": {
+      "enabled": false,
+      "to": []
+    },
+    "push": {
+      "enabled": false
+    }
+  }
+}
