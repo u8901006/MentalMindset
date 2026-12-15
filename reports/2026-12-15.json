@@ -1,0 +1,33 @@
+{
+  "subject": "Daily research report for 2026-12-15",
+  "preview": "Randomized controlled trial of KopOpOuders for PTSD, a preventive blended parenting intervention in addition to psychotherapy for parents with PTSD.",
+  "sources": {
+    "journals": [
+      "Psychological trauma : theory, research, practice and policy"
+    ],
+    "selected_count": 3
+  },
+  "items": [
+    {
+      "title": "Randomized controlled trial of KopOpOuders for PTSD, a preventive blended parenting intervention in addition to psychotherapy for parents with PTSD.",
+      "journal": "Psychological trauma : theory, research, practice and policy"
+    },
+    {
+      "title": "Assessing coercive control in intimate partner violence: Development and validation of a community-oriented screening measure for first responders.",
+      "journal": "Psychological trauma : theory, research, practice and policy"
+    },
+    {
+      "title": "Racism hurts: Race-based traumatic stress predicts bodily pain in midlife Black and Latine Americans.",
+      "journal": "Psychological trauma : theory, research, practice and policy"
+    }
+  ],
+  "delivery": {
+    "email": {
+      "enabled": false,
+      "to": []
+    },
+    "push": {
+      "enabled": false
+    }
+  }
+}
