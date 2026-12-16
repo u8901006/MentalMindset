@@ -1,0 +1,25 @@
+{
+  "subject": "Daily research report for 2026-12-16",
+  "preview": "Sleep Quality and Different Dimensions of Mindfulness Among Neonatal ICU Nurses: Changes Associated With a Brief Mindfulness-Based Intervention.",
+  "sources": {
+    "journals": [
+      "Journal of clinical psychology"
+    ],
+    "selected_count": 1
+  },
+  "items": [
+    {
+      "title": "Sleep Quality and Different Dimensions of Mindfulness Among Neonatal ICU Nurses: Changes Associated With a Brief Mindfulness-Based Intervention.",
+      "journal": "Journal of clinical psychology"
+    }
+  ],
+  "delivery": {
+    "email": {
+      "enabled": false,
+      "to": []
+    },
+    "push": {
+      "enabled": false
+    }
+  }
+}
