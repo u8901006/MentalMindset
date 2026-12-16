@@ -1,16 +1,25 @@
 {
   "subject": "Daily research report for 2026-12-16",
-  "preview": "Sleep Quality and Different Dimensions of Mindfulness Among Neonatal ICU Nurses: Changes Associated With a Brief Mindfulness-Based Intervention.",
+  "preview": "A cognitive-neuroscience model of posttraumatic stress disorder.",
   "sources": {
     "journals": [
-      "Journal of clinical psychology"
+      "Journal of clinical psychology",
+      "Journal of traumatic stress"
     ],
-    "selected_count": 1
+    "selected_count": 3
   },
   "items": [
     {
+      "title": "A cognitive-neuroscience model of posttraumatic stress disorder.",
+      "journal": "Journal of traumatic stress"
+    },
+    {
       "title": "Sleep Quality and Different Dimensions of Mindfulness Among Neonatal ICU Nurses: Changes Associated With a Brief Mindfulness-Based Intervention.",
       "journal": "Journal of clinical psychology"
+    },
+    {
+      "title": "Treatment intensity in intensive trauma-focused therapy for posttraumatic stress disorder: A multicenter naturalistic study of session dose.",
+      "journal": "Journal of traumatic stress"
     }
   ],
   "delivery": {
