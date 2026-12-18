@@ -1,0 +1,63 @@
+{
+  "subject": "Daily research report for 2026-12-18",
+  "preview": "Mechanisms of change in school-based programs to prevent internalising symptoms in children and adolescents: A systematic review and meta-analysis of eight mediator domains.",
+  "sources": {
+    "journals": [
+      "Clinical psychology review",
+      "Journal of consulting and clinical psychology",
+      "Psychological trauma : theory, research, practice and policy"
+    ],
+    "selected_count": 10
+  },
+  "items": [
+    {
+      "title": "Mechanisms of change in school-based programs to prevent internalising symptoms in children and adolescents: A systematic review and meta-analysis of eight mediator domains.",
+      "journal": "Clinical psychology review"
+    },
+    {
+      "title": "Somatic symptom change as a candidate process marker in online mindfulness-based self-help for emotional disorders: Secondary analyses of a randomized clinical trial.",
+      "journal": "Journal of consulting and clinical psychology"
+    },
+    {
+      "title": "Distal and proximal perspectives on the comorbidity network structure of anxiety and depression among adolescents: Insights from network analysis.",
+      "journal": "Psychological trauma : theory, research, practice and policy"
+    },
+    {
+      "title": "The role of morning awakening cortisol in obsessive-compulsive symptom changes after mindfulness training among young adults with childhood maltreatment.",
+      "journal": "Psychological trauma : theory, research, practice and policy"
+    },
+    {
+      "title": "Assessing symptoms that may differentiate genuine from simulated dissociative identity disorder.",
+      "journal": "Psychological trauma : theory, research, practice and policy"
+    },
+    {
+      "title": "Identity matters: Exploring the role of race-based index trauma and racial identity in trauma-related psychopathology.",
+      "journal": "Psychological trauma : theory, research, practice and policy"
+    },
+    {
+      "title": "Patterns of children's posttraumatic growth and adjustment challenges in a grief support-seeking sample: Latent profiles and key associations.",
+      "journal": "Psychological trauma : theory, research, practice and policy"
+    },
+    {
+      "title": "Race-based traumatic stress and spiritual injury: Associations with faith and meaning.",
+      "journal": "Psychological trauma : theory, research, practice and policy"
+    },
+    {
+      "title": "When helping hurts: Secondary traumatic stress, coping, and psychological distress among Turkish mental health professionals following the 2023 Kahramanmaraş earthquakes.",
+      "journal": "Psychological trauma : theory, research, practice and policy"
+    },
+    {
+      "title": "Case reports of fighting immobilization: The paradoxical contribution of flaccid and tonic immobility to the fight.",
+      "journal": "Psychological trauma : theory, research, practice and policy"
+    }
+  ],
+  "delivery": {
+    "email": {
+      "enabled": false,
+      "to": []
+    },
+    "push": {
+      "enabled": false
+    }
+  }
+}
