@@ -1,0 +1,58 @@
+{
+  "subject": "Daily research report for 2026-12-19",
+  "preview": "One Construct or Many? Clarifying the Structure and Meaning of Measures of Psychological and Cognitive Flexibility and Their Components in a Community and Chronic Pain Sample.",
+  "sources": {
+    "journals": [
+      "Assessment",
+      "Psychological trauma : theory, research, practice and policy"
+    ],
+    "selected_count": 9
+  },
+  "items": [
+    {
+      "title": "One Construct or Many? Clarifying the Structure and Meaning of Measures of Psychological and Cognitive Flexibility and Their Components in a Community and Chronic Pain Sample.",
+      "journal": "Assessment"
+    },
+    {
+      "title": "Development and Validation of the Motives for Using Substances for Trauma Coping (MUST-Cope) Questionnaire: A Novel Multidimensional Scale to Assess Trauma-Specific Substance Use Coping Motives.",
+      "journal": "Assessment"
+    },
+    {
+      "title": "\"Let's talk about war\": The associations of children's traumatic stress with their parents' war-related dialogue style and emotional socialization during war.",
+      "journal": "Psychological trauma : theory, research, practice and policy"
+    },
+    {
+      "title": "Beyond the surface: Cross-cultural roots of social anxiety in childhood traumas.",
+      "journal": "Psychological trauma : theory, research, practice and policy"
+    },
+    {
+      "title": "Childhood trauma and depressive symptoms among young adults: The moderating role of career satisfaction.",
+      "journal": "Psychological trauma : theory, research, practice and policy"
+    },
+    {
+      "title": "Examining the individual-level impact of neighborhood-level violent crime on resident mental health.",
+      "journal": "Psychological trauma : theory, research, practice and policy"
+    },
+    {
+      "title": "Mechanisms driving change in perceived social support and compassion among survivors of human trafficking participating in a group-based mind-body intervention: Findings from the healing and resilience after trauma project.",
+      "journal": "Psychological trauma : theory, research, practice and policy"
+    },
+    {
+      "title": "Psychological reactions to historical racism among a sample of African Americans: Considerations for racial trauma.",
+      "journal": "Psychological trauma : theory, research, practice and policy"
+    },
+    {
+      "title": "Taking a bite out of the sex trafficking epidemic: Disordered eating symptomology among sex trafficking survivors.",
+      "journal": "Psychological trauma : theory, research, practice and policy"
+    }
+  ],
+  "delivery": {
+    "email": {
+      "enabled": false,
+      "to": []
+    },
+    "push": {
+      "enabled": false
+    }
+  }
+}
