@@ -1,0 +1,34 @@
+{
+  "subject": "Daily research report for 2026-12-20",
+  "preview": "The Development of a Culturally-Adapted Dialectical Behavioral Therapy-Informed Single-Session Intervention: Encouraging Flexible Control.",
+  "sources": {
+    "journals": [
+      "Assessment",
+      "Journal of clinical psychology"
+    ],
+    "selected_count": 3
+  },
+  "items": [
+    {
+      "title": "The Development of a Culturally-Adapted Dialectical Behavioral Therapy-Informed Single-Session Intervention: Encouraging Flexible Control.",
+      "journal": "Journal of clinical psychology"
+    },
+    {
+      "title": "Testing the Incremental Contribution of the Clinical Assessment of Prosocial Emotions Beyond Self-Reported Callous-Unemotional Traits.",
+      "journal": "Assessment"
+    },
+    {
+      "title": "The MINT Scale: A Fresh Validation of the Multimodal Interoception Questionnaire and Comparison to the MAIA, BPQ and IAS.",
+      "journal": "Assessment"
+    }
+  ],
+  "delivery": {
+    "email": {
+      "enabled": false,
+      "to": []
+    },
+    "push": {
+      "enabled": false
+    }
+  }
+}
