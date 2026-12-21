@@ -1,0 +1,58 @@
+{
+  "subject": "Daily research report for 2026-12-21",
+  "preview": "What Works in Therapy? Patients' Views on Effective Elements of Schema Therapy Versus Treatment as Usual for Cluster-C Personality Disorders.",
+  "sources": {
+    "journals": [
+      "Assessment",
+      "Journal of clinical psychology"
+    ],
+    "selected_count": 9
+  },
+  "items": [
+    {
+      "title": "What Works in Therapy? Patients' Views on Effective Elements of Schema Therapy Versus Treatment as Usual for Cluster-C Personality Disorders.",
+      "journal": "Journal of clinical psychology"
+    },
+    {
+      "title": "Disproportionality of Depressive Reactions and the Process of Change in Cognitive Behavioral Therapy for Depression.",
+      "journal": "Journal of clinical psychology"
+    },
+    {
+      "title": "Extending Safety Planning Beyond Suicide Prevention: The Clinical Utility of Self-Regulation Planning.",
+      "journal": "Journal of clinical psychology"
+    },
+    {
+      "title": "Do Black and White Americans Differ in Willingness to Engage in Traditional, Alternative, and Religious Treatment Modalities for Depression?: A Hypothetical Vignette Study.",
+      "journal": "Journal of clinical psychology"
+    },
+    {
+      "title": "It Happened, It's Not My Fault, and I Can Trust Again\": Compassionate Imagery to Enhance Trauma-Focused Cognitive Behavioural Therapy for Complex PTSD.",
+      "journal": "Journal of clinical psychology"
+    },
+    {
+      "title": "Reimagining Voices: A Case-Based Exploration of Imagery-Enhanced Cognitive Behavioural Therapy for Distressing Voices (IE-CBTv).",
+      "journal": "Journal of clinical psychology"
+    },
+    {
+      "title": "The Hospital Anxiety and Depression Scale in People Living With HIV: A Validity Study in a Hard-to-Reach Population.",
+      "journal": "Journal of clinical psychology"
+    },
+    {
+      "title": "Fear of Involuntary Hospitalization Impacts Veteran Responses to Suicide Screening: Veteran and Staff Perspectives.",
+      "journal": "Journal of clinical psychology"
+    },
+    {
+      "title": "The Switching Verbal Fluency Test: Examining the Effect of Sociodemographic Factors and Psychometric Properties in Culturally, Linguistically and Educationally Diverse Populations.",
+      "journal": "Assessment"
+    }
+  ],
+  "delivery": {
+    "email": {
+      "enabled": false,
+      "to": []
+    },
+    "push": {
+      "enabled": false
+    }
+  }
+}
