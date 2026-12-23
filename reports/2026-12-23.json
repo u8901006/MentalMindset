@@ -1,0 +1,42 @@
+{
+  "subject": "Daily research report for 2026-12-23",
+  "preview": "Measurement Invariance Analysis of the Children's Depression Inventory 2: Short Form by LGBTQ+ Identity in U.S. Adolescents.",
+  "sources": {
+    "journals": [
+      "Assessment",
+      "Journal of clinical psychology"
+    ],
+    "selected_count": 5
+  },
+  "items": [
+    {
+      "title": "Measurement Invariance Analysis of the Children's Depression Inventory 2: Short Form by LGBTQ+ Identity in U.S. Adolescents.",
+      "journal": "Assessment"
+    },
+    {
+      "title": "Clinicians' Perceptions of Assessment and Psychological Intervention for Psychosis With Co-Occurring Obsessive-Compulsive Symptoms.",
+      "journal": "Journal of clinical psychology"
+    },
+    {
+      "title": "The Interpersonal Signature of Unfair Treatment: Hostile Control From Others Characterizes Discrimination and Microaggressions in Black and White U.S. Adults.",
+      "journal": "Assessment"
+    },
+    {
+      "title": "Between Moves: Using Chess to Explore Feelings and Intentions With a Socially Anxious Autistic Adolescent.",
+      "journal": "Journal of clinical psychology"
+    },
+    {
+      "title": "The Relationships of Self-Reported Symptoms and Interpersonal Problems With Structured Diagnostic Interview Acceptance and Satisfaction in Psychotherapy Outpatients.",
+      "journal": "Assessment"
+    }
+  ],
+  "delivery": {
+    "email": {
+      "enabled": false,
+      "to": []
+    },
+    "push": {
+      "enabled": false
+    }
+  }
+}
