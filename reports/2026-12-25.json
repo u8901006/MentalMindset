@@ -1,0 +1,29 @@
+{
+  "subject": "Daily research report for 2026-12-25",
+  "preview": "Transcriptomic signatures of trauma-focused psychotherapy in treatment-resistant depression patients.",
+  "sources": {
+    "journals": [
+      "European journal of psychotraumatology"
+    ],
+    "selected_count": 2
+  },
+  "items": [
+    {
+      "title": "Transcriptomic signatures of trauma-focused psychotherapy in treatment-resistant depression patients.",
+      "journal": "European journal of psychotraumatology"
+    },
+    {
+      "title": "Fractured mirrors: Moral injury and social processing in PTSD through the lens of the temporoparietal junction.",
+      "journal": "European journal of psychotraumatology"
+    }
+  ],
+  "delivery": {
+    "email": {
+      "enabled": false,
+      "to": []
+    },
+    "push": {
+      "enabled": false
+    }
+  }
+}
