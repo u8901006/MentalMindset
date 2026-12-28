@@ -1,0 +1,25 @@
+{
+  "subject": "Daily research report for 2026-12-28",
+  "preview": "A Psychometric Evaluation of the Core Emotional Needs Inventory-Adulthood.",
+  "sources": {
+    "journals": [
+      "Assessment"
+    ],
+    "selected_count": 1
+  },
+  "items": [
+    {
+      "title": "A Psychometric Evaluation of the Core Emotional Needs Inventory-Adulthood.",
+      "journal": "Assessment"
+    }
+  ],
+  "delivery": {
+    "email": {
+      "enabled": false,
+      "to": []
+    },
+    "push": {
+      "enabled": false
+    }
+  }
+}
